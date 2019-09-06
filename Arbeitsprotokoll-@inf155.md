@@ -74,4 +74,4 @@
 
 ## 06.09.2019
 #### Erledigt:
-- Aufräumarbeiten am GitHub Repository
+- Neukonzeptionierung und Umstrukturierung des GitHub Repositories
