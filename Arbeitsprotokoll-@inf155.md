@@ -1,73 +1,77 @@
 ## 13.08.2019
-#### Done:
-- Basic PWA Testing (Online/Offline Data)
+#### Erledigt:
+- PWA Tests (Online/Offline Daten)
 
 #### To-Do:
-- QR-Scanner Implementation (Does it work?)
+- QR-Scanner Implementierung (funktioniert es?)
 
 ## 14.08.2019
-#### Done:
-- Early Stage of CDAA with QR-Scanner, Scan-History and Gallery
-  - Tested on Microsoft Surface and Samsung Galaxy S7
+#### Erledigt:
+- Frühes Stadium des CDAA mit QR-Scanner, Scan-Verlauf und Galerie
+  - Getestet auf Microsoft Surface und Samsung Galaxy S7
 
 #### To-Do:
 - Code Refactoring
-- Style/Theme Completion in Cooperation with @inf166
-- Implementation of PWA Functionality
+- Style/Theme Anpassungen in Kooperation mit @inf166
+- Implementierung der PWA-Funktionalität
 
 ## 21.08.2019 
-#### Done:
-- Minor (undocumented) Bugfixes
-- Gallery & History Image Linking (Access Info-Page via Gallery)
-- Start/Stop/Restart Camera to reduce battery consumption
+#### Erledigt:
+- Kleine (undokumentierte) Fehlerbehebungen
+- Verlinkung von Galerie und Scan-Verlauf -> Gemälde direkt ansteuerbar
+- Start/Stop/Restart Camera um Batterieverbrauch zu verringern
 
 #### To-Do:
-- Implementation of PWA Functionality
+- Implementierung der PWA-Funktionalität
 
 ## 03.09.2019 
-#### Done:
-- Minor Bugfixes & Style Updates
-- Changed QR-Validation Functionality
-- Updated Info Page Structure to work with Styles
-- Updated fakeAPI to work with Image View (ghetto, but fine for prototyping)
-- Added Additional Image View + Navigation (requires internet connection)
+#### Erledigt:
+- Kleine Bugfixes & Style Updates
+- Änderung der QR-Code Validierung
+- Info-Seite auf Styles angepasst
+- "fakeAPI" aktualisiert um eine erweiterte Bildansicht zu ermöglichen
+- Erweiterte Bildansicht + Navigation hinzugefügt
 
 #### To-Do:
-- Info Page Styling
-- Image View Styling -> Needs Rework from @inf166
-- *Implementation of PWA Functionality*
+- Styling der Info-Seite
+- Styling der erweiterten Bildansicht -> Benötigt Rework von @inf166
+- *Implementierung der PWA-Funktionalität*
 
 ## 04.09.2019 
-#### Done:
-- Implementation of PWA Functionality
-  - Manifest File/Icons
+#### Erledigt:
+- Implementierung der PWA-Funktionalität
+  - Manifest & Icons
   - Service-Worker
 - Static Asset Caching
   - Web App (Styles, Scripts, ...)
-  - Gallery Data (gallery.json)
+  - Galerie Daten (gallery.json)
 - Dynamic Asset Caching
-  - Thumbnail Images
-  - Image View Images (will be removed from caching)
+  - Thumbnail Bilder
+  - Bilder aus der erweiterten Bildansicht (sollen vom caching ausgenommen werden)
 
 #### To-Do:
-- Service-Worker Improvements (see comments)
-- Page Styling from/with @inf166
-  - New Navigation Issues
-  - Image View !!!
+- Service-Worker Verbesserungen (siehe kommentare)
+- Styling Verbesserungen von/mit @inf166
+  - Neue Navigation Bugs
+  - Erweiterte Bildansicht
 
-#### Comments:
-- PWA Installation works flawless on Android Devices
-- PWA works offline, but requires multiple reloads to fetch images from dynamic cache
-  - Should be be sufficient for a prototype, but can be improved
-- Image View Images are getting cached
-  - Should be removed from caching as they require a lot of space on the device
-  - Page is only available with active internet connection anyway
+#### Kommentare:
+> - Die Installation der PWA auf Android-Geräten funktioniert einwandfrei. 
+> - Die PWA funktioniert offline, benötigt aber mehrere Reloads um Bilder aus dem dynamischen Cache abzurufen.
+>   - Sollte für den Prototypen ausreichen, kann aber verbessert werden.
+> - Bilder der erweiterten Bildansicht werden gecached
+>   - Sollten vom Caching ausgeschlossen werden um Speicherplatz zu sparen
+>   - Die erweiterte Bildansicht ist sowieso nur mit Internetverbindung aufrufbar
 
 ## 05.09.2019 
-#### Done:
-- Improved Navigation Icon Styling
-- Improved Dynamic Caching
+#### Erledigt:
+- Navigation Icon Styling verbessert
+- Dynamic Caching verbessert
 
 #### To-Do:
-- More Service-Worker Improvements
-- More Page Styling
+- Weitere Service-Worker Verbesserungen
+- Weiteres Page Styling
+
+## 06.09.2019
+#### Erledigt:
+- Aufräumarbeiten am GitHub Repository
