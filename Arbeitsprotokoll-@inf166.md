@@ -30,10 +30,6 @@
 #### To-Do:
 * CSS Clean Up
 
-## 15.08.2019 Teambesprechung
-- @bamalamusic gets own branch for /docs
-- @bamalamusic creates own site for documentation
-
 ## 15.08.2019 
 #### Done:
 - Body fix -> Content now looks like before
