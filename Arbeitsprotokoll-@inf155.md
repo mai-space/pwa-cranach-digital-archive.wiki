@@ -75,3 +75,10 @@
 ## 06.09.2019
 #### Erledigt:
 - Neukonzeptionierung und Umstrukturierung des GitHub Repositories
+  - Beinhaltet die Zusammenlegung von Branches
+
+## 07.09.2019
+#### Erledigt:
+- Allgemeine Fehlerbehebungen
+- Refactoring der Navigation
+- Überarbeitung des Service-Workers
