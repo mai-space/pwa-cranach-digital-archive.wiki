@@ -74,6 +74,9 @@
 #### Erledigt:
 - Allgemeine Fehlerbehebungen
 - Refactoring der Navigation
-- Überarbeitung des Service-Workers
+- Überarbeitung des Service-Workers (siehe kommentare)
 #### To-Do:
 - Funktion zur Vergrößerung von Bildern aus der erweiterten Bildansicht
+#### Kommentare:
+> - Der dynamische Cache funktioniert nun, es treten keine Fetching-Issues mehr auf und es werden nicht länger mehrere Reloads benötigt, um Daten ordnungsgemäß aus dem Cache abzurufen.
+> - Bilder aus der erweiterten Bildansicht werden immernoch gecached, aber bis auf Weiteres ist das kein Problem
