@@ -1,7 +1,6 @@
 ## 13.08.2019
 #### Erledigt:
 - PWA Tests (Online/Offline Daten)
-
 #### To-Do:
 - QR-Scanner Implementierung (funktioniert es?)
 
@@ -9,7 +8,6 @@
 #### Erledigt:
 - Frühes Stadium des CDAA mit QR-Scanner, Scan-Verlauf und Galerie
   - Getestet auf Microsoft Surface und Samsung Galaxy S7
-
 #### To-Do:
 - Code Refactoring
 - Style/Theme Anpassungen in Kooperation mit @inf166
@@ -20,7 +18,6 @@
 - Kleine (undokumentierte) Fehlerbehebungen
 - Verlinkung von Galerie und Scan-Verlauf -> Gemälde direkt ansteuerbar
 - Start/Stop/Restart Camera um Batterieverbrauch zu verringern
-
 #### To-Do:
 - Implementierung der PWA-Funktionalität
 
@@ -31,7 +28,6 @@
 - Info-Seite auf Styles angepasst
 - "fakeAPI" aktualisiert um eine erweiterte Bildansicht zu ermöglichen
 - Erweiterte Bildansicht + Navigation hinzugefügt
-
 #### To-Do:
 - Styling der Info-Seite
 - Styling der erweiterten Bildansicht -> Benötigt Rework von @inf166
@@ -48,13 +44,11 @@
 - Dynamic Asset Caching
   - Thumbnail Bilder
   - Bilder aus der erweiterten Bildansicht (sollen vom caching ausgenommen werden)
-
 #### To-Do:
 - Service-Worker Verbesserungen (siehe kommentare)
 - Styling Verbesserungen von/mit @inf166
   - Neue Navigation Bugs
   - Erweiterte Bildansicht
-
 #### Kommentare:
 > - Die Installation der PWA auf Android-Geräten funktioniert einwandfrei. 
 > - Die PWA funktioniert offline, benötigt aber mehrere Reloads um Bilder aus dem dynamischen Cache abzurufen.
@@ -67,7 +61,6 @@
 #### Erledigt:
 - Navigation Icon Styling verbessert
 - Dynamic Caching verbessert
-
 #### To-Do:
 - Weitere Service-Worker Verbesserungen
 - Weiteres Page Styling
@@ -82,3 +75,5 @@
 - Allgemeine Fehlerbehebungen
 - Refactoring der Navigation
 - Überarbeitung des Service-Workers
+#### To-Do:
+- Funktion zur Vergrößerung von Bildern aus der erweiterten Bildansicht
