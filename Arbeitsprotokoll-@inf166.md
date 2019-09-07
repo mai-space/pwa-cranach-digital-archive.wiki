@@ -49,3 +49,9 @@
 - Galerie FlexGrid
 #### Noch zu tun:
 - Imageview FlexGrid
+
+## 07.09.2019
+#### Erledigt:
+- Imageview FlexGrid & JS
+#### Noch zu tun:
+- Mehr Content zum prototyping
