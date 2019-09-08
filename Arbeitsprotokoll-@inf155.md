@@ -81,3 +81,7 @@
 #### Kommentare:
 > - Der dynamische Cache funktioniert nun, es treten keine Fetching-Issues mehr auf und es werden nicht länger mehrere Reloads benötigt, um Daten ordnungsgemäß aus dem Cache abzurufen.
 > - Bilder aus der erweiterten Bildansicht werden immernoch gecached, aber bis auf Weiteres ist das kein Problem
+
+## 08.09.2019
+#### Erledigt:
+- Suchfunktion für die Galerie
