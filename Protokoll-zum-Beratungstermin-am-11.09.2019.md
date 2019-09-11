@@ -9,13 +9,13 @@
 - "fakeAPI" muss noch von Prof. Noss abgesegnet werden
 
 ### Verbesserungsvorschläge:
-- [ ] Hervorhebung des Suchfelds mittels dünnen Rahmen - Aktiv/Passiv Switch (Call-To-Action)
+- [X] Hervorhebung des Suchfelds mittels dünnen Rahmen - Aktiv/Passiv Switch (Call-To-Action)
 - [ ] Bildvergrößerung & Zoomfunktion (Framework: Lightbox)
 - [ ] Optimierung des Zurück-Buttons (Design, Position)
   -  Infoseite, Bildfokus, Alternative Ansichten
-- [ ] Größe der Überschriften vereinheitlichen
-- [ ] Verbesserungen des Durchschusses bei Infotexten
-- [ ] Abstand der Trennlinien auf der Infoseite vereinheitlichen
+- [X] Größe der Überschriften vereinheitlichen
+- [X] Verbesserungen des Durchschusses bei Infotexten
+- [X] Abstand der Trennlinien auf der Infoseite vereinheitlichen
 - [ ] Infotexte ein-/ausklappbar machen
 - [ ] Ausschließen von alternativen Ansichten vom Caching ([Issue](https://github.com/Inf166/WDSS19-Praxisarbeit-CDAA/issues/7))
 - [ ] Scanverlauf lokal speichern und zurücksetzbar machen
