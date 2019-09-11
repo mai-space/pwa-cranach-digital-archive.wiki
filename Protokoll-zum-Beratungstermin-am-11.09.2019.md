@@ -1,7 +1,7 @@
 ## Protokoll vom 11.09.2019
 
 ### Beantwortete Fragen:
-- Wie geplant sollen nur Hauptbilder/Thumbnails gecached werden und alternative Ansichten nicht.
+- Wie geplant sollen nur Hauptbilder gecached werden und alternative Ansichten nicht.
 - Wie geplant/erwartet soll der Scanverlauf keine Suchfunktion beinhalten.
 - Wie geplant/erwartet wird kein Text-To-Speech benötigt.
 
