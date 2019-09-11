@@ -9,7 +9,7 @@
 - "fakeAPI" muss noch von Prof. Noss abgesegnet werden
 
 ### Verbesserungsvorschläge:
-- [X] Hervorhebung des Suchfelds mittels dünnen Rahmen - Aktiv/Passiv Switch (Call-To-Action)
+- [X] Hervorhebung des Suchfelds mittels dünnem Rahmen - Aktiv/Passiv Switch (Call-To-Action)
 - [ ] Bildvergrößerung & Zoomfunktion (Framework: Lightbox)
 - [ ] Optimierung des Zurück-Buttons (Design, Position)
   -  Infoseite, Bildfokus, Alternative Ansichten
