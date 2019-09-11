@@ -11,7 +11,8 @@
 ### Verbesserungsvorschläge:
 - [ ] Hervorhebung des Suchfelds mittels dünnen Rahmen - Aktiv/Passiv Switch (Call-To-Action)
 - [ ] Bildvergrößerung & Zoomfunktion (Framework: Lightbox)
-- [ ] Verbesserungen des Designs/der Position vom Zurück-Button (Infoseite, Bildfokus, Alternative Ansichten)
+- [ ] Optimierung des Zurück-Buttons (Design, Position)
+  -  Infoseite, Bildfokus, Alternative Ansichten
 - [ ] Größe der Überschriften vereinheitlichen
 - [ ] Verbesserungen des Durchschusses bei Infotexten
 - [ ] Abstand der Trennlinien auf der Infoseite vereinheitlichen
