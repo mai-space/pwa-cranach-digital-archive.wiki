@@ -18,6 +18,7 @@
 - [ ] Abstand der Trennlinien auf der Infoseite vereinheitlichen
 - [ ] Infotexte ein-/ausklappbar machen
 - [ ] Ausschließen von alternativen Ansichten vom Caching
+-  https://github.com/Inf166/WDSS19-Praxisarbeit-CDAA/issues/7
 - [ ] Scanverlauf lokal speichern und zurücksetzbar machen
 - [ ] Aktives Bild im Scanverlauf optisch hervorheben
 
