@@ -91,5 +91,6 @@
 - Funktion zum ein- und ausblenden von Infotexten
 - Behebung eines Fehlers, bei dem der Scanverlauf jedes Mal umgekehrt wurde
 #### To-Do:
+- Ausschluss von alternativen Ansichten beim Caching
 - Bildvergrößerung & Zoomfunktion (Lightbox)
 - Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
