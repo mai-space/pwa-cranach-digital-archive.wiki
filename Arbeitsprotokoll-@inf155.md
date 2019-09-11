@@ -85,3 +85,8 @@
 ## 08.09.2019
 #### Erledigt:
 - Suchfunktion für die Galerie
+
+## 11.09.2019
+#### Erledigt:
+- Funktion zum ein- und ausblenden von Infotexten
+- Behebung eines Fehlers, bei dem der Scanverlauf jedes Mal umgekehrt wurde
