@@ -94,3 +94,10 @@
 - Ausschluss von alternativen Ansichten beim Caching
 - Bildvergrößerung & Zoomfunktion (Lightbox)
 - Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
+
+## 12.09.2019
+#### Erledigt:
+- Alternative Ansichten vom dynamischen Caching ausgeschlossen
+#### To-Do:
+- Bildvergrößerung & Zoomfunktion (Lightbox)
+- Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
