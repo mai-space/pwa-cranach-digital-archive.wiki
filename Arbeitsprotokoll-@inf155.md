@@ -101,3 +101,10 @@
 #### To-Do:
 - Bildvergrößerung & Zoomfunktion (Lightbox)
 - Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
+
+## 13.09.2019
+#### Erledigt:
+- Bildvergrößerung des Hauptbildes und alternativer Ansichten mittels Lightbox
+  - Lightbox v2 beinhaltet keine Zoomfunktion, ist aber seit Jahren für v3 geplant
+#### To-Do:
+- Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
