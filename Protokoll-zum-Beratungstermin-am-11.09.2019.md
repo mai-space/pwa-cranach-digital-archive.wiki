@@ -22,7 +22,7 @@
 - [X] Infotexte ein-/ausklappbar machen
 - [X] Ausschließen von alternativen Ansichten vom Caching ([Issue](https://github.com/Inf166/WDSS19-Praxisarbeit-CDAA/issues/7))
 - [ ] Scanverlauf lokal speichern und zurücksetzbar machen
-- [ ] Aktives Bild im Scanverlauf optisch hervorheben
+- [X] Aktives Bild im Scanverlauf optisch hervorheben
 
 ### Optionale Erweiterungen
 - [ ] Bildvergleich von alternativen Ansichten mit Hauptbild (Framework: JuxtaposeJS)
