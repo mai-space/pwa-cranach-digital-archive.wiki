@@ -10,7 +10,8 @@
 
 ### Verbesserungsvorschläge:
 - [X] Hervorhebung des Suchfelds mittels dünnem Rahmen - Aktiv/Passiv Switch (Call-To-Action)
-- [X] Bildvergrößerung & [ ] Zoomfunktion (Framework: Lightbox)
+- [X] Bildvergrößerung (Framework: Lightbox)
+- [ ] Zoomfunktion
 - [X] Optimierung des Zurück-Buttons bei den alternativen Ansichten (Design, Position)
 - [X] Größe der Überschriften vereinheitlichen
 - [X] Verbesserungen des Durchschusses bei Infotexten
