@@ -109,3 +109,8 @@
   - Warum keine andere Library? Lightbox ließ sich einfach im bestehenden Script umsetzen
 #### To-Do:
 - Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
+
+## 19.09.2019
+#### Erledigt:
+- Kleine Fehlerbehebungen
+- Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
