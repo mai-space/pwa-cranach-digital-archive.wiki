@@ -54,3 +54,15 @@
 #### Erledigt:
 - Imageview FlexGrid & JS
 - Mehr Content zum prototyping
+
+## 11.9.2019
+#### Noch zu tun:
+- Finetuning der Schriftgröße und Durchschuss
+- Button zum Reset der Scanhistory
+- QRScan Ansicht zentrieren und Dirty Hack fixen
+
+## 19.9.2019
+#### Erledigt:
+- Finetuning der Schriftgröße und Durchschuss
+- Button zum Reset der Scanhistory
+- QRScan Ansicht zentrieren und Dirty Hack fixen
