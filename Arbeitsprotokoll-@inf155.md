@@ -115,6 +115,6 @@
 - Kleine Fehlerbehebungen
 - Lokale Speicherung des Scanverlaufs + Möglichkeit zum Zurücksetzen (IndexedDB)
 
-## 19. - 21.09.2019
+## 19.09.2019 - 21.09.2019
 #### Erledigt:
 -  Großteil der Dokumentation & Reflexion der Projektarbeit
